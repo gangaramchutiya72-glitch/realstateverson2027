@@ -1,0 +1,506 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg-page: #f4f2ec;
+  --accent-main: #5c6f5e;
+  --accent-deep: #3e4f40;
+  --accent-soft: #e6ebe6;
+  --accent-border: #b8c4b8;
+  --ink-dark: #1f2421;
+  --ink-soft: #535c56;
+  --surface-white: #ffffff;
+  --surface-tint: #faf9f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-page);
+  color: var(--ink-dark);
+  margin: 0;
+  padding: 0;
+}
+
+.page-container {
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 0.95rem 1rem 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: linear-gradient(180deg, var(--bg-page) 0%, #eceae1 55%, var(--accent-soft) 100%);
+  min-height: 100dvh;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+/* Header */
+.topbar1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, var(--accent-deep) 0%, var(--accent-main) 100%);
+  border: 1.5px solid var(--accent-border);
+  border-radius: 18px;
+  padding: 0.72rem 1.1rem;
+  box-shadow: 0 6px 16px rgba(31, 36, 33, 0.12);
+}
+
+.topbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-circle1 {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--accent-border);
+  background-color: var(--surface-white);
+  flex-shrink: 0;
+}
+
+.logo-circle1 .logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.topbar-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--surface-white);
+}
+
+.topbar-sub {
+  margin: 2px 0 0;
+  font-size: 0.74rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.topbar-pill {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ink-dark);
+  background-color: var(--surface-white);
+  border-radius: 999px;
+  padding: 0.36rem 0.8rem;
+  white-space: nowrap;
+}
+
+.card1 {
+  padding: 1.15rem;
+  border-radius: 18px;
+  border: 1.5px solid var(--accent-border);
+  box-shadow: 0 8px 20px rgba(31, 36, 33, 0.07);
+}
+
+.icon-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Primary Hero Grid */
+.home-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.side-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+/* Wallet */
+.wallet-card {
+  background: linear-gradient(145deg, var(--accent-deep) 0%, var(--accent-main) 100%);
+  border-top: 4px solid var(--ink-dark);
+  color: var(--surface-white);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.95rem;
+}
+
+.wallet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wallet-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.wallet-head h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.wallet-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  background-color: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.wallet-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.wallet-metric {
+  background-color: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+  padding: 0.8rem 0.9rem;
+}
+
+.label {
+  font-size: 0.76rem;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.wallet-card .label {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.balance {
+  font-size: 1.16rem;
+  font-weight: 800;
+  margin: 0.25rem 0 0;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+}
+
+.card-button {
+  background-color: var(--surface-white);
+  color: var(--accent-deep);
+  font-weight: 700;
+  padding: 0.68rem 0.9rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--surface-white);
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.card-button:hover {
+  background-color: var(--accent-soft);
+  transform: translateY(-1px);
+}
+
+/* Quick Actions */
+.icon-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.grid-item {
+  background-color: var(--surface-white);
+  border: 1.5px solid var(--accent-border);
+  padding: 0.82rem 0.9rem;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--ink-dark);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.grid-item:hover {
+  border-color: var(--accent-main);
+  background-color: var(--surface-tint);
+}
+
+.grid-icon {
+  color: var(--accent-deep);
+}
+
+/* Lucky Draw */
+.lucky-draw-card {
+  background: linear-gradient(155deg, var(--surface-white) 0%, var(--accent-soft) 100%);
+  border-top: 4px solid var(--accent-deep);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.8rem;
+  flex: 1;
+}
+
+.lucky-top {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.lucky-top h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.full-button {
+  font-weight: 700;
+  padding: 0.72rem 1rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.go-button {
+  width: 100%;
+  background-color: var(--ink-dark);
+  color: var(--surface-white);
+}
+
+.go-button:hover {
+  background-color: var(--accent-deep);
+}
+
+/* Invitation & Share Card */
+.invitation-card {
+  background: var(--surface-white);
+  border-top: 4px solid var(--accent-main);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.invite-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.invite-title-group h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.link-button {
+  color: var(--accent-deep);
+  font-size: 0.84rem;
+  font-weight: 700;
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.link-button:hover {
+  text-decoration: underline;
+}
+
+.invite-link-bar {
+  background-color: var(--surface-tint);
+  border: 1px dashed var(--accent-border);
+  border-radius: 12px;
+  padding: 0.7rem 0.9rem;
+}
+
+.link-text {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-dark);
+  word-break: break-all;
+  margin: 0;
+}
+
+.invite-actions {
+  display: grid;
+  grid-template-columns: 1.4fr 0.6fr;
+  gap: 0.65rem;
+}
+
+.copy-button {
+  background: linear-gradient(90deg, var(--accent-deep) 0%, var(--accent-main) 100%);
+  color: var(--surface-white);
+}
+
+.share-outline-btn {
+  background-color: var(--accent-soft);
+  color: var(--accent-deep);
+  border: 1.5px solid var(--accent-border);
+}
+
+/* Lower Grid */
+.home-lower-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+/* Quest Rewards */
+.quest-rewards-card {
+  background-color: var(--surface-white);
+  border-top: 4px solid var(--accent-main);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.quest-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--accent-soft);
+}
+
+.quest-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.quest-head h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.quest-count {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-deep);
+  background-color: var(--accent-soft);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.quest-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: 12px;
+  background-color: var(--surface-tint);
+  border: 1px solid var(--accent-soft);
+}
+
+.quest-icon-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background-color: var(--accent-soft);
+  color: var(--accent-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.quest-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+}
+
+.quest-row-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.quest-text {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+
+.quest-reward {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--accent-deep);
+  white-space: nowrap;
+}
+
+.quest-progress-bar-container {
+  background-color: var(--accent-soft);
+  border-radius: 999px;
+  height: 0.42rem;
+  overflow: hidden;
+}
+
+.quest-progress-bar-fill {
+  background-color: var(--accent-main);
+  height: 100%;
+  border-radius: 999px;
+}
+
+.quest-progress {
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+@media (max-width: 780px) {
+  .home-hero-grid,
+  .home-lower-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .invite-actions {
+    grid-template-columns: 1fr;
+  }
+}
